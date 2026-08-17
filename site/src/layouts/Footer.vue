@@ -60,12 +60,9 @@
             </div>
           </div>
         </a-col>
-        <a-col :md="6" :sm="24" :xs="24">
+        <!-- <a-col :md="6" :sm="24" :xs="24">
           <div class="footer-center">
             <h2>{{ isCN ? '友情链接' : 'Links' }}</h2>
-            <div v-if="showJeecg">
-              <a href="http://www.jeecg.com/" target="_blank">Jeecg</a>
-            </div>
             <div>
               <a href="https://cn.vuejs.org/" target="_blank">Vue</a>
             </div>
@@ -79,8 +76,8 @@
               <a href="https://antdv.formilyjs.org/" target="_blank">@formily/antdv</a>
             </div>
           </div>
-        </a-col>
-        <a-col :md="6" :sm="24" :xs="24">
+        </a-col> -->
+        <a-col :md="12" :sm="24" :xs="24">
           <div class="footer-center">
             <h2>
               <img
@@ -88,27 +85,26 @@
                 class="title-icon"
                 src="https://gw.alipayobjects.com/zos/rmsportal/nBVXkrFdWHxbZlmMbsaH.svg"
               />
-              <span>{{ isCN ? '更多产品' : 'More Products' }}</span>
+              <span>{{ isCN ? '友情链接' : 'Links' }}</span>
             </h2>
             <div>
-              <a href="https://antv.alipay.com/" rel="noopener noreferrer" target="_blank">AntV</a>
+              <a href="https://mentorbook.ai" target="_blank" rel="noopener">MentorBook</a>
               <span>-</span>
-              <span>{{ isCN ? '数据可视化' : 'Data Visualization' }}</span>
+              <span>{{ isCN ? 'AI 个性化学习平台' : 'AI Learning Platform & Mentor' }}</span>
             </div>
             <div>
-              <a href="https://eggjs.org/" rel="noopener noreferrer" target="_blank">Egg</a>
+              <a href="https://pireel.com" target="_blank" rel="noopener">Pireel</a>
               <span>-</span>
-              <span>{{ isCN ? '企业级 Node 开发框架' : 'Enterprise Node Framework' }}</span>
+              <span>{{ isCN ? 'AI 视频剪辑工具' : 'The AI Video Editor' }}</span>
+            </div>
+            <div>
+              <a href="https://songdio.ai" target="_blank" rel="noopener">Songdio</a>
+              <span>-</span>
+              <span>{{ isCN ? 'AI 音乐生成器' : 'AI Music Generator' }}</span>
             </div>
           </div>
         </a-col>
       </a-row>
-    </div>
-    <div style="padding: 10px 144px">
-      备案号：
-      <a href="https://beian.miit.gov.cn/#/Integrated/index" target="_blank">浙ICP备19034671号</a>
-      &nbsp;&nbsp;&nbsp; 增值电信业务经营许可证：
-      <a href="https://beian.miit.gov.cn/#/Integrated/index" target="_blank">浙B2-20220161</a>
     </div>
   </footer>
 </template>
